@@ -1,7 +1,7 @@
 import pandas as pd
 import plotly.graph_objects as go  # Importación de plotly.graph_objects como go
 import streamlit as st
-
+st.header('Análisis de anuncios de venta de vehículos')
 car_data = pd.read_csv('data/vehicles_us.csv')
 
 # Crear un checkbox para el grafico de dispersion
