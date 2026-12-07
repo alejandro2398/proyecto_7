@@ -31,7 +31,7 @@ if scatter_checkbox:
         # Escribe mensaje en la aplicacion
     st.write('Creacion de grafico de dispersión para el conjunto de datos de anuncio de ventas de coche')
         #Crear un scatter plot (grafico de dispersion) utilizando plotly.graph_objects
-    fig2 = go.Figure(data=[go.Scatter(x=car_data['odometer'], y=car_data['price'])])
+    fig2 = go.Figure(data=[go.Scatter(x=car_data['odometer'], y=car_data['price'], mode='markers')])
 
         # Se añade un título al gráfico si lo deseas
     fig2.update_layout(title_text='Dispercion del odometro vs precio')
