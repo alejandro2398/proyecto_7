@@ -2,7 +2,7 @@ import pandas as pd
 import plotly.graph_objects as go  # Importación de plotly.graph_objects como go
 import streamlit as st
 
-car_data = pd.read_csv('C:/Users/aleja/Documents/proyecto_7/data/vehicles_us.csv')
+car_data = pd.read_csv('data/vehicles_us.csv')
 
 # Crear un checkbox para el grafico de dispersion
 hist_checkbox = st.checkbox('Construir histograma')
